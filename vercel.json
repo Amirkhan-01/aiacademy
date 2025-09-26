@@ -3,54 +3,14 @@
   "name": "ai-academy",
   "builds": [
     {
-      "src": "index.html",
+      "src": "**/*",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "/index.html"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        }
-      ]
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/courses",
-      "destination": "/#courses",
-      "permanent": false
-    },
-    {
-      "source": "/about",
-      "destination": "/#about",
-      "permanent": false
-    },
-    {
-      "source": "/contact",
-      "destination": "/#contact",
-      "permanent": false
+      "dest": "/$1"
     }
   ]
 }
