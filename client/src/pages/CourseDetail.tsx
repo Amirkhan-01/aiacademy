@@ -179,7 +179,7 @@ const CourseDetail: React.FC = () => {
         title: 'Data Preprocessing',
         description: 'Learn how to prepare and clean your data',
         duration: '3 hours',
-        isLocked: true,
+        isLocked: false,
         lectures: [
           {
             id: '5',
@@ -187,7 +187,7 @@ const CourseDetail: React.FC = () => {
             duration: '30 min',
             type: 'video',
             isCompleted: false,
-            isLocked: true
+            isLocked: false
           },
           {
             id: '6',
@@ -195,7 +195,7 @@ const CourseDetail: React.FC = () => {
             duration: '25 min',
             type: 'video',
             isCompleted: false,
-            isLocked: true
+            isLocked: false
           },
           {
             id: '7',
@@ -203,7 +203,211 @@ const CourseDetail: React.FC = () => {
             duration: '20 min',
             type: 'video',
             isCompleted: false,
-            isLocked: true
+            isLocked: false
+          },
+          {
+            id: '8',
+            title: 'Data Preprocessing Lab',
+            duration: '45 min',
+            type: 'assignment',
+            isCompleted: false,
+            isLocked: false
+          }
+        ]
+      },
+      {
+        id: '3',
+        title: 'Supervised Learning Algorithms',
+        description: 'Explore classification and regression algorithms',
+        duration: '4 hours',
+        isLocked: false,
+        lectures: [
+          {
+            id: '9',
+            title: 'Linear Regression',
+            duration: '35 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '10',
+            title: 'Logistic Regression',
+            duration: '30 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '11',
+            title: 'Decision Trees',
+            duration: '40 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '12',
+            title: 'Random Forest',
+            duration: '25 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '13',
+            title: 'Support Vector Machines',
+            duration: '35 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '14',
+            title: 'Algorithm Comparison Lab',
+            duration: '60 min',
+            type: 'assignment',
+            isCompleted: false,
+            isLocked: false
+          }
+        ]
+      },
+      {
+        id: '4',
+        title: 'Unsupervised Learning',
+        description: 'Discover patterns in data without labels',
+        duration: '3 hours',
+        isLocked: false,
+        lectures: [
+          {
+            id: '15',
+            title: 'K-Means Clustering',
+            duration: '30 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '16',
+            title: 'Hierarchical Clustering',
+            duration: '25 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '17',
+            title: 'Principal Component Analysis (PCA)',
+            duration: '40 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '18',
+            title: 'Clustering Project',
+            duration: '50 min',
+            type: 'assignment',
+            isCompleted: false,
+            isLocked: false
+          }
+        ]
+      },
+      {
+        id: '5',
+        title: 'Model Evaluation and Optimization',
+        description: 'Learn to evaluate and improve your models',
+        duration: '3.5 hours',
+        isLocked: false,
+        lectures: [
+          {
+            id: '19',
+            title: 'Cross-Validation',
+            duration: '30 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '20',
+            title: 'Performance Metrics',
+            duration: '35 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '21',
+            title: 'Hyperparameter Tuning',
+            duration: '40 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '22',
+            title: 'Overfitting and Regularization',
+            duration: '30 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '23',
+            title: 'Model Optimization Lab',
+            duration: '55 min',
+            type: 'assignment',
+            isCompleted: false,
+            isLocked: false
+          }
+        ]
+      },
+      {
+        id: '6',
+        title: 'Real-World Applications',
+        description: 'Apply ML to solve real business problems',
+        duration: '4 hours',
+        isLocked: false,
+        lectures: [
+          {
+            id: '24',
+            title: 'Case Study: Customer Segmentation',
+            duration: '45 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '25',
+            title: 'Case Study: Fraud Detection',
+            duration: '40 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '26',
+            title: 'Case Study: Recommendation Systems',
+            duration: '50 min',
+            type: 'video',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '27',
+            title: 'Final Project: End-to-End ML Pipeline',
+            duration: '120 min',
+            type: 'assignment',
+            isCompleted: false,
+            isLocked: false
+          },
+          {
+            id: '28',
+            title: 'Course Completion Quiz',
+            duration: '15 min',
+            type: 'quiz',
+            isCompleted: false,
+            isLocked: false
           }
         ]
       }

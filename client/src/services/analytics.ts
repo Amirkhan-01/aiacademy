@@ -1,5 +1,12 @@
 // Analytics and Performance Monitoring Service
 
+// Type declarations for global objects
+declare global {
+  interface Window {
+    dataLayer: any[];
+  }
+}
+
 interface AnalyticsEvent {
   action: string;
   category: string;

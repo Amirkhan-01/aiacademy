@@ -41,7 +41,7 @@ const Courses: React.FC = () => {
   const [sortBy, setSortBy] = useState('popular')
   const [showFilters, setShowFilters] = useState(false)
 
-  // Mock data - replace with actual API call
+  // Comprehensive course catalog with prepared lectures
   const mockCourses: Course[] = [
     {
       id: '1',
@@ -144,10 +144,80 @@ const Courses: React.FC = () => {
       enrolledCount: 1950,
       price: 199,
       tags: ['Q-Learning', 'Policy Gradient', 'Game AI']
+    },
+    {
+      id: '7',
+      title: 'Data Science Fundamentals',
+      description: 'Complete introduction to data science with Python, statistics, and visualization.',
+      instructor: 'Dr. Maria Garcia',
+      instructorAvatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face',
+      thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop',
+      duration: '10 weeks',
+      level: 'Beginner',
+      category: 'Data Science',
+      rating: 4.7,
+      reviewCount: 980,
+      enrolledCount: 12300,
+      price: 89,
+      originalPrice: 129,
+      tags: ['Python', 'Pandas', 'Matplotlib', 'Statistics'],
+      isPopular: true
+    },
+    {
+      id: '8',
+      title: 'Advanced Neural Networks',
+      description: 'Deep dive into advanced neural network architectures and optimization techniques.',
+      instructor: 'Prof. David Park',
+      instructorAvatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
+      thumbnail: 'https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=250&fit=crop',
+      duration: '16 weeks',
+      level: 'Advanced',
+      category: 'Deep Learning',
+      rating: 4.9,
+      reviewCount: 420,
+      enrolledCount: 2800,
+      price: 249,
+      tags: ['GANs', 'Transformers', 'Optimization', 'Research'],
+      isNew: true
+    },
+    {
+      id: '9',
+      title: 'AI for Business Applications',
+      description: 'Learn how to implement AI solutions in business contexts and drive digital transformation.',
+      instructor: 'Dr. Lisa Johnson',
+      instructorAvatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop&crop=face',
+      thumbnail: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop',
+      duration: '8 weeks',
+      level: 'Intermediate',
+      category: 'Business AI',
+      rating: 4.6,
+      reviewCount: 650,
+      enrolledCount: 5400,
+      price: 159,
+      tags: ['Strategy', 'ROI', 'Implementation', 'Case Studies']
+    },
+    {
+      id: '10',
+      title: 'Generative AI and Large Language Models',
+      description: 'Explore the latest in generative AI, from GPT to DALL-E and beyond.',
+      instructor: 'Dr. Alex Chen',
+      instructorAvatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face',
+      thumbnail: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop',
+      duration: '12 weeks',
+      level: 'Advanced',
+      category: 'Generative AI',
+      rating: 4.9,
+      reviewCount: 1100,
+      enrolledCount: 8900,
+      price: 199,
+      originalPrice: 299,
+      tags: ['GPT', 'DALL-E', 'Prompt Engineering', 'Fine-tuning'],
+      isPopular: true,
+      isNew: true
     }
   ]
 
-  const categories = ['All', 'Machine Learning', 'Deep Learning', 'NLP', 'Computer Vision', 'AI Ethics', 'Reinforcement Learning']
+  const categories = ['All', 'Machine Learning', 'Deep Learning', 'NLP', 'Computer Vision', 'AI Ethics', 'Reinforcement Learning', 'Data Science', 'Business AI', 'Generative AI']
   const levels = ['All', 'Beginner', 'Intermediate', 'Advanced']
 
   useEffect(() => {

@@ -314,8 +314,6 @@ const paymentSchema = new mongoose.Schema({
 // Indexes for performance
 paymentSchema.index({ userId: 1, status: 1 });
 paymentSchema.index({ courseId: 1, status: 1 });
-paymentSchema.index({ transactionId: 1 });
-paymentSchema.index({ stripePaymentIntentId: 1 });
 paymentSchema.index({ status: 1, createdAt: -1 });
 paymentSchema.index({ 'billingDetails.email': 1 });
 paymentSchema.index({ paidAt: -1 });

@@ -266,7 +266,6 @@ const userSchema = new mongoose.Schema({
 });
 
 // Indexes for performance
-userSchema.index({ email: 1 });
 userSchema.index({ subscriptionType: 1, subscriptionStatus: 1 });
 userSchema.index({ 'enrolledCourses.courseId': 1 });
 userSchema.index({ totalPoints: -1 });

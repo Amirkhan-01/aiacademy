@@ -17,6 +17,8 @@ const userRoutes = require('./routes/users');
 const paymentRoutes = require('./routes/payments');
 const progressRoutes = require('./routes/progress');
 const playgroundRoutes = require('./routes/playground');
+const healthRoutes = require('./routes/health');
+const errorRoutes = require('./routes/errors');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -89,10 +91,7 @@ app.use(session({
 }));
 
 // Database connection
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/ai-academy', {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
-})
+mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/ai-academy')
 .then(() => {
   console.log('✅ Connected to MongoDB');
 })
@@ -112,6 +111,8 @@ app.get('/api/health', (req, res) => {
 });
 
 // API Routes
+app.use('/api/health', healthRoutes);
+app.use('/api/errors', errorRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/courses', courseRoutes);
 app.use('/api/users', userRoutes);
