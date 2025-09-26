@@ -1,0 +1,6 @@
+Contact: mailto:security@aiacademy.com
+Expires: 2025-12-31T23:59:59.000Z
+Encryption: https://aiacademy.com/pgp-key.txt
+Acknowledgments: https://aiacademy.com/security-acknowledgments
+Policy: https://aiacademy.com/security-policy
+Hiring: https://aiacademy.com/careers
