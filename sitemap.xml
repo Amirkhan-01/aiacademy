@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aiacademy.com/</loc>
+    <loc>https://ai-academy-20250927.netlify.app/</loc>
     <lastmod>2025-09-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aiacademy.com/courses</loc>
+    <loc>https://ai-academy-20250927.netlify.app/courses</loc>
     <lastmod>2025-09-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://aiacademy.com/about</loc>
+    <loc>https://ai-academy-20250927.netlify.app/about</loc>
     <lastmod>2025-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aiacademy.com/contact</loc>
+    <loc>https://ai-academy-20250927.netlify.app/contact</loc>
     <lastmod>2025-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aiacademy.com/playground</loc>
+    <loc>https://ai-academy-20250927.netlify.app/playground</loc>
     <lastmod>2025-09-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
