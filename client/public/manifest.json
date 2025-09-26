@@ -1,0 +1,79 @@
+{
+  "name": "AI Academy - Learn AI & Machine Learning",
+  "short_name": "AI Academy",
+  "description": "Master AI and Machine Learning with expert-led courses, hands-on projects, and interactive coding playground.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["education", "productivity", "developer"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Courses",
+      "short_name": "Courses",
+      "description": "View all available AI and ML courses",
+      "url": "/courses",
+      "icons": [
+        {
+          "src": "/icon-courses.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Code Playground",
+      "short_name": "Playground",
+      "description": "Practice coding with interactive playground",
+      "url": "/playground",
+      "icons": [
+        {
+          "src": "/icon-playground.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
