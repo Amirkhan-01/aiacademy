@@ -17,4 +17,8 @@ Allow: /contact/
 Allow: /playground/
 
 # Crawl-delay for respectful crawling
+<<<<<<< HEAD
 Crawl-delay: 1
+=======
+Crawl-delay: 1
+>>>>>>> f574a40602174ba0cc32efd577c2b3910c83a7cf

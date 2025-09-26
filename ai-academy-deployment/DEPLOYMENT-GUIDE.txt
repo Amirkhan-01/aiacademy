@@ -26,4 +26,8 @@
 - Progressive Web App ready
 
 ## Ready to Go Live!
+<<<<<<< HEAD
 Your website is 100% ready for production deployment!
+=======
+Your website is 100% ready for production deployment!
+>>>>>>> f574a40602174ba0cc32efd577c2b3910c83a7cf
