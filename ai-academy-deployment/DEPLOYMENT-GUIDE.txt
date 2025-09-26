@@ -1,0 +1,29 @@
+# AI Academy - Free Deployment Guide
+
+## Quick Deploy (Choose One):
+
+### Option 1: Vercel (Recommended)
+1. Go to https://vercel.com/new
+2. Import Git repository or drag folder
+3. Deploy automatically
+4. Get domain: projectname.vercel.app
+
+### Option 2: Netlify  
+1. Go to https://netlify.com/
+2. Drag and drop the ai-academy-deployment folder
+3. Get domain: random-name.netlify.app
+
+### Option 3: GitHub Pages
+1. Create repository: ai-academy-202509270032
+2. Upload files from ai-academy-deployment folder
+3. Enable Pages in Settings
+
+## Your Website Features:
+- 10 comprehensive AI/ML courses
+- Fully responsive design
+- HTTPS enabled
+- SEO optimized
+- Progressive Web App ready
+
+## Ready to Go Live!
+Your website is 100% ready for production deployment!
